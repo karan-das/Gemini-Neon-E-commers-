@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-dot: "DotGothic16", monospace;
+  --color-canvas: #F5F4F1;
+  --color-surface: #ECEAE4;
+  --color-ink: #111111;
+  --color-muted: #6B6965;
+  --color-accent: #C85A32;
+  --color-accent-hover: #A94824;
+  --color-hairline: rgba(17, 17, 17, 0.1);
+}
+
+@layer base {
+  html {
+    background-color: #F5F4F1;
+    color: #111111;
+    font-family: "DM Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: #F5F4F1;
+    color: #111111;
+    overflow-x: hidden;
+  }
+
+  /* Custom sleek minimal scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #F5F4F1;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: rgba(17, 17, 17, 0.22);
+    border-radius: 999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(17, 17, 17, 0.42);
+  }
+}
+
+/* Signature Circular LED Dot-Matrix Typography for Hero & Oversized Display */
+.dot-matrix-led {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 900;
+  letter-spacing: 0.055em;
+  text-transform: uppercase;
+  background-image: radial-gradient(circle, var(--dot-color, #111111) 39%, transparent 45%);
+  background-size: var(--dot-size, 5px) var(--dot-size, 5px);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  line-height: 0.96;
+  text-wrap: balance;
+}
+
+.dot-matrix-led-sm {
+  --dot-size: 3.5px;
+  font-family: "DM Sans", sans-serif;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background-image: radial-gradient(circle, var(--dot-color, #111111) 40%, transparent 46%);
+  background-size: 3.5px 3.5px;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  line-height: 1.04;
+}
+
+/* Crisp Dot-Matrix Font for Section Headings, Numbers & Editorial Labels */
+.font-dot-matrix {
+  font-family: "DotGothic16", monospace;
+  letter-spacing: 0.08em;
+  font-feature-settings: "tnum" on, "lnum" on;
+}
+
+/* Subtle architectural dot grid texture for accents */
+.bg-dot-subtle {
+  background-image: radial-gradient(circle, rgba(17, 17, 17, 0.14) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+/* Tabular numeral enforcement */
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Reduced motion compliance */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "KOVA — Architectural Fashion House",
+  "description": "Minimal futuristic luxury fashion storefront featuring dot-matrix editorial typography, curated menswear, womenswear, and accessories, and an instant Atelier styling advisor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
